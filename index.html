@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Listening Skills - Interactive Poster</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0a0a0a;
+            overflow-x: hidden;
+        }
+        
+        .font-display {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        
+        /* Animated gradient background */
+        .gradient-bg {
+            background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+        }
+        
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        /* Floating animation */
+        .float {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        /* Pulse glow */
+        .pulse-glow {
+            animation: pulse-glow 2s ease-in-out infinite;
+        }
+        
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 20px rgba(255,255,255,0.2); }
+            50% { box-shadow: 0 0 40px rgba(255,255,255,0.5); }
+        }
+        
+        /* Card tilt effect */
+        .tilt-card {
+            transition: transform 0.3s ease;
+            transform-style: preserve-3d;
+        }
+        
+        /* Sound wave animation */
+        .sound-wave {
+            display: flex;
+            align-items: center;
+            gap: 3px;
+            height: 40px;
+        }
+        
+        .bar {
+            width: 4px;
+            background: white;
+            border-radius: 2px;
+            animation: wave 1.2s ease-in-out infinite;
+        }
+        
+        .bar:nth-child(1) { height: 20%; animation-delay: 0s; }
+        .bar:nth-child(2) { height: 60%; animation-delay: 0.1s; }
+        .bar:nth-child(3) { height: 40%; animation-delay: 0.2s; }
+        .bar:nth-child(4) { height: 80%; animation-delay: 0.3s; }
+        .bar:nth-child(5) { height: 30%; animation-delay: 0.4s; }
+        
+        @keyframes wave {
+            0%, 100% { transform: scaleY(0.5); opacity: 0.5; }
+            50% { transform: scaleY(1); opacity: 1; }
+        }
+        
+        /* Glitch effect for title */
+        .glitch {
+            position: relative;
+            color: white;
+        }
+        
+        .glitch::before,
+        .glitch::after {
+            content: attr(data-text);
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        
+        .glitch::before {
+            left: 2px;
+            text-shadow: -1px 0 #ff00c1;
+            clip: rect(44px, 450px, 56px, 0);
+            animation: glitch-anim 5s infinite linear alternate-reverse;
+        }
+        
+        .glitch::after {
+            left: -2px;
+            text-shadow: -1px 0 #00fff9;
+            clip: rect(44px, 450px, 56px, 0);
+            animation: glitch-anim2 5s infinite linear alternate-reverse;
+        }
+        
+        @keyframes glitch-anim {
+            0% { clip: rect(300;400;600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #0a0a0a;
+            overflow-x: hidden;
+        }
+        
+        .font-display {
+            font-family: 'Space Grotesk', sans-serif;
+        }
+        
+        /* Animated gradient background */
+        .gradient-bg {
+            background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+            background-size: 400% 400%;
+            animation: gradient 15s ease infinite;
+        }
+        
+        @keyframes gradient {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        
+        /* Floating animation */
+        .float {
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        
+        /* Pulse glow */
+        .pulse-glow {
+            animation: pulse-glow 2s ease-in-out infinite;
+        }
+        
+        @keyframes pulse-glow {
+            0%, 100% { box-shadow: 0 0 20px rgba(255,255,255,0.2); }
+            50% { box-shadow: 0 0 40px rgba(255,255,255,0.5); }
+        }
+        
+        /* Card tilt effect */
+        .tilt-card {
+            transition: transform 0.3s ease;
+            transform-style: preserve-3d;
+        }
+        
+        /* Sound wave animation */
+        .sound-wave {
+            display: flex;
+            align-items: center;
+            gap: 3px;
+            height: 40px;
+        }
+        
+        .bar {
+            width: 4px;
+            background: white;
+            border-radius: 2px;
+            animation: wave 1.2s ease-in-out infinite;
+        }
+        
+        .bar:nth-child(1) { height: 20%; animation-delay: 0s; }
+        .bar:nth-child(2) { height: 60%; animation-delay: 0.1s; }
+        .bar:nth-child(3) { height: 40%; animation-delay: 0.2s; }
+        .bar:nth-child(4) { height: 80%; animation-delay: 0.3s; }
+        .bar:nth-child(5) { height: 30%; animation-delay: 0.4s; }
+        
+        @keyframes wave {
+            0%, 100% { transform: scaleY(0.5); opacity: 0.5; }
+            50% { transform: scaleY(1); opacity: 1; }
+        }
+        
+        /* Glitch effect for title */
+        .glitch {
+            position: relative;
+            color: white;
+        }
+        
+        .glitch::before,
+        .glitch::after {
+            content: attr(data-text);
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        
+        .glitch::before {
+            left: 2px;
+            text-shadow: -1px 0 #ff00c1;
+            clip: rect(44px, 450px, 56px, 0);
+            animation: glitch-anim 5s infinite linear alternate-reverse;
+        }
+        
+        .glitch::after {
+            left: -2px;
+            text-shadow: -1px 0 #00fff9;
+            clip: rect(44px, 450px, 56px, 0);
+            animation: glitch-anim2 5s infinite linear alternate-reverse;
+        }
+        
+        @keyframes glitch-anim {
+            0% { clip: rect(31px, 9999px, 94px, 0); }
+            20% { clip: rect(78px, 9999px, 23px, 0); }
+            40% { clip: rect(12px, 9999px, 67px, 0); }
+            60% { clip: rect(89px, 9999px, 12px, 0); }
+            80% { clip: rect(45px, 9999px, 78px, 0); }
+            100% { clip: rect(23px, 9999px, 56px, 0); }
+        }
+        
+        @keyframes glitch-anim2 {
+            0% { clip: rect(65px, 9999px, 34px, 0); }
+            20% { clip: rect(12px, 9999px, 89px, 0); }
+            40% { clip: rect(78px, 9999px, 12px, 0); }
+            60% { clip: rect(34px, 9999px, 67px, 0); }
+            80% { clip: rect(56px, 9999px, 23px, 0); }
+            100% { clip: rect(89px, 9999px, 45px, 0); }
+        }
+        
+        /* Particle effect */
+        .particle {
+            position: absolute;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+            pointer-events: none;
+            animation: particle-float 10s infinite linear;
+        }
+        
+        @keyframes particle-float {
+            0% { transform: translateY(100vh) scale(0); opacity: 0; }
+            10% { opacity: 1; }
+            90% { opacity: 1; }
+            100% { transform: translateY(-100vh) scale(1); opacity: 0; }
+        }
+        
+        /* Interactive hover states */
+        .interactive-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        
+        .interactive-card:hover {
+            transform: translateY(-10px) scale(1.02);
+        }
+        
+        .interactive-card.active {
+            transform: scale(1.05);
+            z-index: 10;
+        }
+        
+        /* Typewriter effect */
+        .typewriter {
+            overflow: hidden;
+            border-right: 3px solid white;
+            white-space: nowrap;
+            animation: typing 3.5s steps(40, end), blink-caret 0.75s step-end infinite;
+        }
+        
+        @keyframes typing {
+            from { width: 0 }
+            to { width: 100% }
+        }
+        
+        @keyframes blink-caret {
+            from, to { border-color: transparent }
+            50% { border-color: white; }
+        }
+        
+        /* Custom scrollbar */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        
+        ::-webkit-scrollbar-track {
+            background: #1a1a1a;
+        }
+        
+        ::-webkit-scrollbar-thumb {
+            background: linear-gradient(180deg, #ee7752, #e73c7e);
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body class="min-h-screen text-white relative">
+
+    <!-- Animated Background -->
+    <div class="fixed inset-0 gradient-bg opacity-20 z-0"></div>
+    <div id="particles" class="fixed inset-0 z-0 pointer-events-none"></div>
+
+    <!-- Main Container -->
+    <div class="relative z-10 container mx-auto px-4 py-8 min-h-screen flex flex-col">
+        
+        <!-- Header with Name -->
+        <header class="text-center mb-12 float">
+            <div class="inline-block relative">
+                <h1 class="font-display text-6xl md:text-8xl font-bold mb-4 glitch" data-text="LISTENING">
+                    LISTENING
+                </h1>
+                <div class="absolute -bottom-2 left-0 w-full h-1 bg-gradient-to-r from-transparent via-white to-transparent"></div>
+            </div>
+            <p class="text-xl md:text-2xl text-gray-300 mt-4 font-light tracking-widest uppercase">
+                Extensive vs Intensive
+            </p>
+            <div class="mt-6 inline-block px-6 py-3 bg-white/10 backdrop-blur-md rounded-full border border-white/20 pulse-glow">
+                <span class="text-sm uppercase tracking-wider text-gray-300">Created by</span>
+                <span class="ml-2 font-display text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-yellow-300 to-pink-500">
+                    Ensieh Safariyan
+                </span>
+            </div>
+        </header>
+
+        <!-- Interactive Cards Container -->
+        <div class="flex-1 flex flex-col lg:flex-row gap-8 items-stretch justify-center max-w-7xl mx-auto w-full">
+            
+            <!-- Extensive Listening Card -->
+            <div class="interactive-card flex-1 bg-gradient-to-br from-blue-600/20 to-purple-600/20 backdrop-blur-lg rounded-3xl p-8 border border-white/10 cursor-pointer relative overflow-hidden group" onclick="toggleCard(this, 'extensive')">
+                <div class="absolute inset-0 bg-blue-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                
+                <div class="relative z-10">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="font-display text-4xl font-bold text-blue-300">Extensive</h2>
+                        <div class="sound-wave opacity-50 group-hover:opacity-100 transition-opacity">
+                            <div class="bar bg-blue-400"></div>
+                            <div class="bar bg-blue-400"></div>
+                            <div class="bar bg-blue-400"></div>
+                            <div class="bar bg-blue-400"></div>
+                            <div class="bar bg-blue-400"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="text-6xl mb-4">🌊</div>
+                    
+                    <p class="text-lg text-gray-300 mb-6 leading-relaxed">
+                        Flow with the language. Absorb meaning naturally through immersion and volume.
+                    </p>
+                    
+                    <div class="space-y-3 details-container overflow-hidden transition-all duration-500 max-h-0 opacity-0">
+                        <div class="bg-white/5 rounded-xl p-4 border-l-4 border-blue-400">
+                            <h3 class="font-bold text-blue-300 mb-2">🎯 Goal</h3>
+                            <p class="text-sm text-gray-400">General comprehension & fluency building</p>
+                        </div>
+                        <div class="bg-white/5 rounded-xl p-4 border-l-4 border-blue-400">
+                            <h3 class="font-bold text-blue-300 mb-2">📚 Materials</h3>
+                            <p class="text-sm text-gray-400">Podcasts, movies, audiobooks, music</p>
+                        </div>
+                        <div class="bg-white/5 rounded-xl p-4 border-l-4 border-blue-400">
+                            <h3 class="font-bold text-blue-300 mb-2">⚡ Approach</h3>
+                            <p class="text-sm text-gray-400">Relaxed, no dictionary, catch the gist</p>
+                        </div>
+                        <div class="bg-white/5 rounded-xl p-4 border-l-4 border-blue-400">
+                            <h3 class="font-bold text-blue-300 mb-2">🧠 Cognitive Load</h3>
+                            <p class="text-sm text-gray-400">Low - enjoyable and sustainable</p>
+                        </div>
+                    </div>
+                    
+                    <button class="mt-6 w-full py-3 rounded-xl bg-blue-500/20 hover:bg-blue-500/40 border border-blue-400/30 transition-all duration-300 font-semibold text-blue-300 group-hover:scale-105">
+                        Click to Explore
+                    </button>
+                </div>
+            </div>
+
+            <!-- VS Divider -->
+            <div class="flex items-center justify-center lg:flex-col">
+                <div class="w-20 h-20 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center border border-white/20 pulse-glow">
+                    <span class="font-display text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-br from-yellow-400 to-pink-600">VS</span>
+                </div>
+            </div>
+
+            <!-- Intensive Listening Card -->
+            <div class="interactive-card flex-1 bg-gradient-to-br from-red-600/20 to-orange-600/20 backdrop-blur-lg rounded-3xl p-8 border border-white/10 cursor-pointer relative overflow-hidden group" onclick="toggleCard(this, 'intensive')">
+                <div class="absolute inset-0 bg-red-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                
+                <div class="relative z-10">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="font-display text-4xl font-bold text-red-300">Intensive</h2>
+                        <div class="sound-wave opacity-50 group-hover:opacity-100 transition-opacity">
+                            <div class="bar bg-red-400"></div>
+                            <div class="bar bg-red-400"></div>
+                            <div class="bar bg-red-400"></div>
+                            <div class="bar bg-red-400"></div>
+                            <div class="bar bg-red-400"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="text-6xl mb-4">🎯</div>
+                    
+                    <p class="text-lg text-gray-300 mb-6 leading-relaxed">
+                        Dissect every sound. Analyze, transcribe, and master the details with precision.
+                    </p>
+                    
+                    <div class="space-y-3 details-container overflow-hidden transition-all duration-500 max-h-0 opacity-0">
+                        <div class="bg-white/5 rounded-xl p-4 border-l-4 border-red-400">
+                            <h3 class="font-bold text-red-300 mb-2">🎯 Goal</h3>
+                            <p class="text-sm text-gray-400">Accuracy & detailed understanding</p>
+                        </div>
+                        <div class="bg-white/5 rounded-xl p-4 border-l-4 border-red-400">
+                            <h3 class="font-bold text-red-300 mb-2">📚 Materials</h3>
+                            <p class="text-sm text-gray-400">Short clips, transcripts, dictations</p>
+                        </div>
+                        <div class="bg-white/5 rounded-xl p-4 border-l-4 border-red-400">
+                            <h3 class="font-bold text-red-300 mb-2">⚡ Approach</h3>
+                            <p class="text-sm text-gray-400">Active, pause/rewind, note-taking</p>
+                        </div>
+                        <div class="bg-white/5 rounded-xl p-4 border-l-4 border-red-400">
+                            <h3 class="font-bold text-red-300 mb-2">🧠 Cognitive Load</h3>
+                            <p class="text-sm text-gray-400">High - focused and demanding</p>
+                        </div>
+                    </div>
+                    
+                    <button class="mt-6 w-full py-3 rounded-xl bg-red-500/20 hover:bg-red-500/40 border border-red40 border border-blue-400/30 transition-all duration-300 font-semibold text-blue-300 group-hover:scale-105">
+                        Click to Explore
+                    </button>
+                </div>
+            </div>
+
+            <!-- VS Divider -->
+            <div class="flex items-center justify-center lg:flex-col">
+                <div class="w-20 h-20 rounded-full bg-white/10 backdrop-blur-md flex items-center justify-center border border-white/20 pulse-glow">
+                    <span class="font-display text-2xl font-bold text-transparent bg-clip-text bg-gradient-to-br from-yellow-400 to-pink-600">VS</span>
+                </div>
+            </div>
+
+            <!-- Intensive Listening Card -->
+            <div class="interactive-card flex-1 bg-gradient-to-br from-red-600/20 to-orange-600/20 backdrop-blur-lg rounded-3xl p-8 border border-white/10 cursor-pointer relative overflow-hidden group" onclick="toggleCard(this, 'intensive')">
+                <div class="absolute inset-0 bg-red-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                
+                <div class="relative z-10">
+                    <div class="flex items-center justify-between mb-6">
+                        <h2 class="font-display text-4xl font-bold text-red-300">Intensive</h2>
+                        <div class="sound-wave opacity-50 group-hover:opacity-100 transition-opacity">
+                            <div class="bar bg-red-400"></div>
+                            <div class="bar bg-red-400"></div>
+                            <div class="bar bg-red-400"></div>
+                            <div class="bar bg-red-400"></div>
+                            <div class="bar bg-red-400"></div>
+                        </div>
+                    </div>
+                    
+                    <div class="text-6xl mb-4">🎯</div>
+                    
+                    <p class="text-lg text-gray-300 mb-6 leading-relaxed">
+                        Dissect every sound. Analyze, transcribe, and master the details with precision.
+                    </p>
+                    
+                    <div class="space-y-3 details-container overflow-hidden transition-all duration-500 max-h-0 opacity-0">
+                        <div class="bg-white/5 rounded-xl p-4 border-l-4 border-red-400">
+                            <h3 class="font-bold text-red-300 mb-2">🎯 Goal</h3>
+                            <p class="text-sm text-gray-400">Accuracy & detailed understanding</p>
+                        </div>
+                        <div class="bg-white/5 rounded-xl p-4 border-l-4 border-red-400">
+                            <h3 class="font-bold text-red-300 mb-2">📚 Materials</h3>
+                            <p class="text-sm text-gray-400">Short clips, transcripts, dictations</p>
+                        </div>
+                        <div class="bg-white/5 rounded-xl p-4 border-l-4 border-red-400">
+                            <h3 class="font-bold text-red-300 mb-2">⚡ Approach</h3>
+                            <p class="text-sm text-gray-400">Active, pause/rewind, note-taking</p>
+                        </div>
+                        <div class="bg-white/5 rounded-xl p-4 border-l-4 border-red-400">
+                            <h3 class="font-bold text-red-300 mb-2">🧠 Cognitive Load</h3>
+                            <p class="text-sm text-gray-400">High - focused and demanding</p>
+                        </div>
+                    </div>
+                    
+                    <button class="mt-6 w-full py-3 rounded-xl bg-red-500/20 hover:bg-red-500/40 border border-red-400/30 transition-all duration-300 font-semibold text-red-300 group-hover:scale-105">
+                        Click to Explore
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Comparison Matrix -->
+        <div class="mt-12 max-w-4xl mx-auto w-full">
+            <div class="bg-white/5 backdrop-blur-lg rounded-2xl p-6 border border-white/10">
+                <h3 class="font-display text-2xl font-bold text-center mb-6 text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-red-400">
+                    Quick Comparison Matrix
+                </h3>
+                <div class="grid grid-cols-3 gap-4 text-center">
+                    <div class="font-bold text-gray-400 py-2">Aspect</div>
+                    <div class="font-bold text-blue-400 py-2">Extensive</div>
+                    <div class="font-bold text-red-400 py-2">Intensive</div>
+                    
+                    <div class="py-3 border-t border-white/10 text-gray-300">Volume</div>
+                    <div class="py-3 border-t border-white/10 text-blue-300">High</div>
+                    <div class="py-3 border-t border-white/10 text-red-300">Low</div>
+                    
+                    <div class="py-3 border-t border-white/10 text-gray-300">Speed</div>
+                    <div class="py-3 border-t border-white/10 text-blue-300">Natural pace</div>
+                    <div class="py-3 border-t border-white/10 text-red-300">Controlled</div>
+                    
+                    <div class="py-3 border-t border-white/10 text-gray-300">Focus</div>
+                    <div class="py-3 border-t border-white/10 text-blue-300">Meaning</div>
+                    <div class="py-3 border-t border-white/10 text-red-300">Form</div>
+                    
+                    <div class="py-3 border-t border-white/10 text-gray-300">Result</div>
+                    <div class="py-3 border-t border-white/10 text-blue-300">Fluency</div>
+                    <div class="py-3 border-t border-white/10 text-red-300">Accuracy</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer Quote -->
+        <footer class="mt-12 text-center pb-8">
+            <p class="text-gray-500 italic text-lg">
+                "Balance both approaches for complete listening mastery"
+            </p>
+            <div class="mt-4 flex justify-center gap-4">
+                <button onclick="resetCards()" class="px-6 py-2 rounded-full bg-white/10 hover:bg-white/20 transition-all text-sm border border-white/20">
+                    Reset View
+                </button>
+                <button onclick="toggleAll()" class="px-6 py-2 rounded-full bg-gradient-to-r from-blue-500 to-red-500 hover:opacity-90 transition-all text-sm font-semibold">
+                    Expand All
+                </button>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        // Create floating particles
+        function createParticles() {
+            const container = document.getElementById('particles');
+            const particleCount = 30;
+            
+            for (let i = 0; i < particleCount; i++) {
+                const particle = document.createElement('div');
+                particle.className = 'particle';
+                particle.style.left = Math.random() * 100 + '%';
+                particle.style.width = Math.random() * 4 + 2 + 'px';
+                particle.style.height = particle.style.width;
+                particle.style.animationDuration = Math.random() * 10 + 10 + 's';
+                particle.style.animationDelay = Math.random() * 5 + 's';
+                container.appendChild(particle);
+            }
+        }
+        
+        createParticles();
+
+        // Card interaction
+        let activeCards = new Set();
+        
+        function toggleCard(element, type) {
+            const details = element.querySelector('.details-container');
+            const isActive = element.classList.contains('active');
+            
+            if (isActive) {
+                // Collapse
+                element.classList.remove('active');
+                details.style.maxHeight = '0';
+                details.style.opacity = '0';
+                activeCards.delete(type);
+                
+                // Reset button text
+                element.querySelector('button').textContent = 'Click to Explore';
+            } else {
+                // Expand
+                element.classList.add('active');
+                details.style.maxHeight = details.scrollHeight + 'px';
+                details.style.opacity = '1';
+                activeCards.add(type);
+                
+                // Change button text
+                element.querySelector('button').textContent = 'Click to Collapse';
+            }
+        }
+        
+        function resetCards() {
+            document.querySelectorAll('.interactive-card').forEach(card => {
+                card.classList.remove('active');
+                const details = card.querySelector('.details-container');
+                details.style.maxHeight = '0';
+                details.style.opacity = '0';
+                card.querySelector('button').textContent = 'Click to Explore';
+            });
+            activeCards.clear();
+        }
+        
+        function toggleAll() {
+            const cards = document.querySelectorAll('.interactive-card');
+            const allExpanded = activeCards.size === 2;
+            
+            if (allExpanded) {
+                resetCards();
+            } else {
+                cards.forEach((card, index) => {
+                    const type = index === 0 ? 'extensive' : 'intensive';
+                    if (!activeCards.has(type)) {
+                        toggleCard(card, type);
+                    }
+                });
+            }
+        }
+
+        // Mouse move parallax effect
+        document.addEventListener('mousemove', (e) => {
+            const cards = document.querySelectorAll('.interactive-card');
+            const x = (window.innerWidth - e.pageX) / 50;
+            const y = (window.innerHeight - e.pageY) / 50;
+            
+            cards.forEach((card, index) => {
+                const modifier = index === 0 ? 1 : -1;
+                if (!card.classList.contains('active')) {
+                    card.style.transform = `translateX(${x * modifier}px) translateY(${y * modifier}px)`;
+                }
+            });
+        });
+
+        // Add tilt effect on mouse move for cards
+        document.querySelectorAll('.interactive-card').forEach(card => {
+            card.addEventListener('mousemove', (e) => {
+                const rect = card.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                
+                const centerX = rect.width / 2;
+                const centerY = rect.height / 2;
+                
+                const rotateX = (y - centerY) / 20;
+                const rotateY = (centerX - x) / 20;
+                
+                if (!card.classList.contains('active')) {
+                    card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale(1.02)`;
+                }
+            });
+            
+            card.addEventListener('mouseleave', () => {
+                if (!card.classList.contains('active')) {
+                    card.style.transform = 'perspective(1000px) rotateX(0) rotateY(0) scale(1)';
+                }
+            });
+        });
+
+        // Typewriter effect for subtitle on load
+        window.addEventListener('load', () => {
+            const subtitle = document.querySelector('header p');
+            subtitle.classList.add('typewriter');
+        });
+    </script>
+</body>
+</html>
